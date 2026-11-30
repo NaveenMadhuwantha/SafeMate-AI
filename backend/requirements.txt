@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+websockets
+watchdog
+pywin32
+psutil
+google-genai
+requests
+
